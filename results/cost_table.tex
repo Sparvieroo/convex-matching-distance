@@ -1,0 +1,33 @@
+\begin{table}[ht]
+\centering
+\caption{Number of evaluations (two persistence diagrams and one bottleneck distance each) needed to certify $\mathrm{MD}$ and $\mathrm{CMD}$ up to relative precision $\varepsilon$, and running time per distance. Medians over the pairs for which the MD run was certified within 30 minutes; the number of MD runs not certified within this limit (out of 100 pairs) is reported separately. Ratio: median over pairs of the ratio between the numbers of evaluations of MD and CMD.}
+\label{tab:cost}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{ccc|cc|c|c|cc}
+\toprule
+ & & & \multicolumn{2}{c|}{Evaluations} & Ratio & Not certified & \multicolumn{2}{c}{Time (s)} \\
+Dataset & Degree & $\varepsilon$ & MD & CMD & MD/CMD & MD & MD & CMD \\
+\midrule
+Synthetic & $H_0$ & 0.5 & 644.5 & 13 & 55.5 & 0 & 22.4 & 0.44 \\
+ &  & 0.2 & 1830 & 19.5 & 93.0 & 0 & 62.4 & 0.68 \\
+ &  & 0.1 & 3623 & 27.5 & 122.0 & 0 & 123.8 & 0.98 \\
+ &  & 0.05 & 5909 & 35 & 170.7 & 5 & 207.2 & 1.22 \\
+\cmidrule{2-9}
+ & $H_1$ & 0.5 & 1184.5 & 13 & 86.5 & 0 & 46.5 & 0.48 \\
+ &  & 0.2 & 4139.5 & 21 & 223.2 & 0 & 143.3 & 0.78 \\
+ &  & 0.1 & 10903 & 27 & 469.8 & 2 & 394.4 & 1.01 \\
+ &  & 0.05 & 15690 & 37 & 403.8 & 35 & 546.1 & 1.42 \\
+\midrule
+Attractors & $H_0$ & 0.5 & 208 & 9.5 & 22.9 & 0 & 11.0 & 0.70 \\
+ &  & 0.2 & 628 & 15.5 & 36.0 & 0 & 36.1 & 1.21 \\
+ &  & 0.1 & 1390.5 & 21 & 61.3 & 0 & 84.1 & 1.63 \\
+ &  & 0.05 & 2855 & 25 & 109.0 & 3 & 176.4 & 2.05 \\
+\cmidrule{2-9}
+ & $H_1$ & 0.5 & 204.5 & 7.5 & 28.0 & 0 & 12.2 & 0.69 \\
+ &  & 0.2 & 777.5 & 13 & 70.7 & 0 & 47.7 & 1.11 \\
+ &  & 0.1 & 2336 & 17 & 155.7 & 3 & 146.7 & 1.51 \\
+ &  & 0.05 & 5895 & 21 & 343.2 & 17 & 395.7 & 1.79 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

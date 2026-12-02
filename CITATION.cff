@@ -1,11 +1,43 @@
 cff-version: 1.2.0
-title: "convex-matching-distance"
-version: 1.0.0
-license: "MIT"
-type: software
-message: "If you use this software, please cite it as below."
+message: "If you use this code, please cite the paper below."
+version: "1.1"
+date-released: "2026-12-02"
+license: MIT
+title: "The Convex Matching Distance in Multiparameter Persistence: code and results"
 authors:
-  - given-names: Francesco
-    family-names: Conti
-    affiliation: "Inria, DataShape team"
-    orcid: "https://orcid.org/0000-0002-6385-6944"
+  - family-names: Conti
+    given-names: Francesco
+  - family-names: Frosini
+    given-names: Patrizio
+  - family-names: Fugacci
+    given-names: Ulderico
+  - family-names: Mosig García
+    given-names: Eloy
+  - family-names: Quercioli
+    given-names: Nicola
+  - family-names: Scaramuccia
+    given-names: Sara
+  - family-names: Tombari
+    given-names: Francesca
+preferred-citation:
+  type: article
+  title: "The Convex Matching Distance in Multiparameter Persistence"
+  authors:
+    - family-names: Conti
+      given-names: Francesco
+    - family-names: Frosini
+      given-names: Patrizio
+    - family-names: Fugacci
+      given-names: Ulderico
+    - family-names: Mosig García
+      given-names: Eloy
+    - family-names: Quercioli
+      given-names: Nicola
+    - family-names: Scaramuccia
+      given-names: Sara
+    - family-names: Tombari
+      given-names: Francesca
+  identifiers:
+    - type: other
+      value: "arXiv:2512.02944"
+  url: "https://arxiv.org/abs/2512.02944"

@@ -1,0 +1,39 @@
+--- a/include/hera/matching/matching_distance.hpp
++++ b/include/hera/matching/matching_distance.hpp
+@@ -518,8 +518,26 @@
+ 
+         std::vector<UbExperimentRecord> ub_experiment_results;
+ 
++        // time limit in seconds, read from the environment variable
++        // HERA_MD_TIME_LIMIT; unset or 0 means no limit (original behaviour).
++        // When the limit is reached the loop stops and the current lower
++        // bound is returned, with the actual error computed below.
++        double time_limit_seconds = 0.0;
++        if (const char* tl = std::getenv("HERA_MD_TIME_LIMIT")) {
++            time_limit_seconds = std::atof(tl);
++        }
++
+         while(not dual_cells_queue.empty()) {
+ 
++            if (time_limit_seconds > 0.0) {
++                double seconds_elapsed = std::chrono::duration_cast<std::chrono::milliseconds>(
++                        timer.now() - start_time).count() / 1000.0;
++                if (seconds_elapsed > time_limit_seconds) {
++                    std::cerr << "Warning: time limit reached, error not guaranteed." << std::endl;
++                    break;
++                }
++            }
++
+             CellWithValue<R> dual_cell = dual_cells_queue.top();
+             dual_cells_queue.pop();
+             assert(dual_cell.has_corner_value()
+--- a/include/hera/matching_distance.h
++++ b/include/hera/matching_distance.h
+@@ -7,6 +7,7 @@
+ #include <chrono>
+ #include <tuple>
+ #include <algorithm>
++#include <cstdlib>
+ 
+ 
+ #include "matching/common_defs.h"

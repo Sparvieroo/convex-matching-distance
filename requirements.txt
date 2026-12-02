@@ -1,0 +1,8 @@
+gudhi==3.10.1
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+contourpy
+Pillow

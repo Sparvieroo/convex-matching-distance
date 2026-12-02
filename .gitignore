@@ -1,0 +1,13 @@
+cost_experiment/data_cost/
+cost_experiment/results/
+cost_experiment/logs/
+cost_experiment/jobs/
+retrieval_classification/data_retrieval/
+retrieval_classification/results/
+retrieval_classification/logs/
+retrieval_classification/jobs/
+retrieval_classification/mpeg7shapeB.tar.gz
+retrieval_classification/prepare_*
+hera-master/
+__pycache__/
+.DS_Store
